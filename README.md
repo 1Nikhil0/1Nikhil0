@@ -1,10 +1,8 @@
 ## Hello, 👋 I'm Nikhil.
 
-I’m a Adobe Certified Professional - Adobe Experience Manager Developer and also a front-end developer and I always look for a challenging opportunity to learn and grow. Ideally to attain practical knowledge.I’m a Hard-working, Self-Learner, Calm, Patient and a very Good Team-player
-
-* 🔭 I’m currently working in Cognizant
-* 🔭 I’m a Adobe Certified Professional - Adobe Experience Manager Developer
-* 🌱 I’m currently learning Adobe AEM Forms
+* 🔭 I'm an Adobe Certified AEM Sites & Forms Developer with 4+ years designing scalable components, adaptive forms and OSGi services for global enterprises.
+* 🔭 I’m currently working in Nextrow Digital
+* 🌱 I’m currently learning and working with AEM EDS (Adobe Experience Manager Edge Delivery Services) and Adobe Analytics.
 * ⚡ Hobbies: I play basketball, guitar, drums, I also read books.
 ---
 ### Find me all around the web
